@@ -1,0 +1,16 @@
+.git
+.gitignore
+.dockerignore
+.venv/
+venv/
+__pycache__/
+*.db
+*.sqlite3
+scratch_*.py
+search_results_debug.json
+.pytest_cache/
+tests/
+test_*.py
+Dockerfile
+README.md
+SELF_HOSTING_GUIDE.md
